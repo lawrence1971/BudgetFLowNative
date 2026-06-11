@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "BudgetFlow",
+    "slug": "budgetflow-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D0D0D",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.budgetflow.mobile"
+    },
+    "android": {
+      "package": "com.budgetflow.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D0D0D"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "budgetflow-local"
+      }
+    }
+  }
+}
